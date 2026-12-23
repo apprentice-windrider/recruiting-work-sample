@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaden Zhang — Recruiting work sample</title>
+<meta name="description" content="A recruiter operating ledger: role calibration, sourcing, offer design, and the human decisions behind them.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jaden Zhang — Recruiting work sample">
+<meta property="og:description" content="A recruiter operating ledger: role calibration, sourcing, offer design, and the human decisions behind them.">
+<meta property="og:url" content="https://apprentice-windrider.github.io/recruiting-work-sample/v1/">
+<meta property="og:site_name" content="Jaden Zhang">
+<link rel="canonical" href="https://apprentice-windrider.github.io/recruiting-work-sample/v1/">
+
+<style>
+  :root{
+    --paper:#F4F1E8;
+    --surface:#FCFBF7;
+    --ink:#0F161D;
+    --ink-2:#3F4B57;
+    --muted:#5A6673;
+    --line:#D9D3C4;
+    --line-strong:#1A2530;
+    --red:#B03A26;
+    --agent:#355F7A;
+    --real:#1F6B4E;
+    --sample:#8E6A1E;
+    --dark-text:#EFECE2;
+    --dark-muted:#A7B0B7;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    --hand:"Bradley Hand","Ink Free","Segoe Print","Segoe Script","Comic Sans MS","Apple Chancery",cursive;
+    --radius:2px;
+    --max:1120px;
+    --body:720px;
+  }
+  *{box-sizing:border-box}
+  html{background:var(--paper);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--red);color:var(--paper)}
+  a{color:inherit;text-decoration-color:rgba(15,22,29,.25);text-underline-offset:3px}
+  a:hover{text-decoration-color:var(--red)}
+  button{font:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--red);outline-offset:2px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:10px 14px;z-index:100}
+  .skip:focus{left:16px;top:16px}
+
+  .progress{position:fixed;top:0;left:0;width:100%;height:2px;background:var(--red);transform:scaleX(0);transform-origin:0 50%;z-index:80;pointer-events:none}
+  .page{max-width:var(--max);margin:0 auto;padding:0 32px 76px}
+  .masthead{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0 14px;border-bottom:1px solid var(--line);font:10.5px/1.3 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+  .masthead .who{color:var(--ink)}
+  .masthead a{text-decoration:none;color:var(--ink)}
+  .masthead a:hover{color:var(--red)}
+  .hero{padding:46px 0 0}
+  .eyebrow{font:10.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,5.6vw,4.9rem);line-height:1.02;letter-spacing:-.035em;max-width:980px;margin:18px 0 20px;text-wrap:balance}
+  .lede{font-size:18px;line-height:1.55;color:var(--ink-2);max-width:680px;margin:0}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line);margin:30px 0 20px}
+  .stat{padding:16px 18px 14px;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:0;padding-left:0}
+  .stat b{display:block;font:500 34px/1 var(--mono);letter-spacing:-.07em}
+  .stat span{display:block;margin-top:7px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+  .context{font-size:14px;line-height:1.55;color:var(--ink-2);max-width:850px;margin:0 0 22px}
+  .hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:8px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 15px;border:1px solid var(--ink);border-radius:var(--radius);background:var(--ink);color:var(--paper);font:600 13px/1.2 var(--sans);text-decoration:none}
+  .btn:hover{background:var(--red);border-color:var(--red);text-decoration:none}
+  .micro{font:10.5px/1.4 var(--mono);letter-spacing:.03em;color:var(--muted)}
+
+  .cal-card{border:1px solid var(--line);border-left:3px solid var(--red);background:var(--surface);border-radius:var(--radius);max-width:840px;margin:28px 0 8px;padding:18px 20px}
+  .cal-kicker{font:10px/1.3 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--red);margin-bottom:11px}
+  .cal-row{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:9px 0;border-top:1px solid var(--line)}
+  .cal-row:first-of-type{border-top:0;padding-top:0}
+  .cal-key{font:10px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+  .cal-val{font-size:15px;line-height:1.55;color:var(--ink-2)}
+  .cal-val strong{color:var(--ink)}
+  details{border-top:1px solid var(--line);padding:12px 0}
+  details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:14px;font:600 13px/1.4 var(--sans);color:var(--ink)}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font:400 18px/1 var(--mono);color:var(--red)}
+  details[open] summary::after{content:"–"}
+  details p{margin:10px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+  .cal-card details{margin-top:14px}
+  .cal-card details p{max-width:760px}
+
+  .section{padding-top:62px}
+  .section-head{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start;border-top:1px solid var(--line-strong);padding-top:17px}
+  .section-num{font:11px/1.2 var(--mono);letter-spacing:.06em;color:var(--red);padding-top:9px}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.2vw,2.8rem);line-height:1.05;letter-spacing:-.025em;margin:0}
+  .section-body{max-width:var(--body);margin-left:74px}
+  .section-lede{font-size:17px;line-height:1.55;color:var(--ink-2);max-width:640px;margin:11px 0 24px}
+  .small{font-size:14.5px;line-height:1.55;color:var(--ink-2)}
+  .mono{font-family:var(--mono)}
+  .red{color:var(--red)}
+
+  .role-tabs{display:flex;gap:0;border-bottom:1px solid var(--line)}
+  .role-tab{border:0;border-bottom:2px solid transparent;background:transparent;padding:10px 14px 9px;font:600 13px/1.2 var(--sans);color:var(--muted)}
+  .role-tab:first-child{padding-left:0}
+  .role-tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--red)}
+  .role-panel{border:1px solid var(--line);background:var(--surface);padding:22px 22px 18px}
+  .role-panel h3{font:400 28px/1.1 var(--serif);margin:0 0 16px}
+  .role-list{list-style:none;margin:0;padding:0}
+  .role-list li{display:grid;grid-template-columns:102px 1fr;gap:13px;padding:10px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.6;color:var(--ink-2)}
+  .role-list li:first-child{border-top:0;padding-top:0}
+  .role-list .k{font:10px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+  .role-list strong{color:var(--ink)}
+
+  .callout{max-width:760px;border-left:3px solid var(--red);padding:2px 0 2px 16px;margin:24px 0 22px;font-size:15px;line-height:1.55;color:var(--ink)}
+  .callout strong{display:block;font:10px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:5px}
+  .gate-strip{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:8px 0 12px;font:9.5px/1.2 var(--mono);letter-spacing:.09em;text-transform:uppercase}
+  .gate-agent{color:var(--agent)}
+  .gate-line{position:relative;flex:1;min-width:72px;height:2px;background:var(--agent)}
+  .gate-line::before,.gate-line::after{content:"";position:absolute;top:50%;width:9px;height:9px;border-radius:50%;background:var(--agent);transform:translateY(-50%)}
+  .gate-line::before{left:24%}
+  .gate-line::after{left:62%}
+  .gate-bar{display:block;width:14px;height:40px;flex:0 0 auto;overflow:visible}
+  .gate-bar path{fill:none;stroke:var(--red);stroke-width:2.6;stroke-linecap:round;vector-effect:non-scaling-stroke}
+  .gate-human{font:16px/1.2 var(--hand);letter-spacing:0;text-transform:none;color:var(--red)}
+  .gate-result{color:var(--ink)}
+
+  .evidence{margin-top:22px;background:var(--ink);color:var(--dark-text);border-radius:var(--radius);padding:20px 22px}
+  .evidence-head{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid rgba(239,236,226,.22);padding-bottom:12px;margin-bottom:4px}
+  .evidence-title{font:10px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dark-muted)}
+  .stamp{font:9.5px/1 var(--mono);letter-spacing:.16em;border:1px solid;padding:4px 8px;border-radius:2px;white-space:nowrap}
+  .stamp.real{color:#A6DFBC;border-color:rgba(166,223,188,.55)}
+  .stamp.sample{color:#E5C782;border-color:rgba(229,199,130,.65)}
+  .run-tabs{display:flex;gap:20px;border-bottom:1px solid rgba(239,236,226,.2);margin:14px 0 6px}
+  .run-tab{border:0;border-bottom:1px solid transparent;background:transparent;color:var(--dark-muted);padding:8px 0;font:10px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+  .run-tab[aria-selected="true"]{color:var(--dark-text);border-bottom-color:#F2B48A}
+  .funnel{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:6px}
+  .funnel.funnel-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fstep{padding:12px 12px 4px;border-left:1px solid rgba(239,236,226,.17);min-width:0}
+  .fstep:first-child{border-left:0;padding-left:0}
+  .fstep b{display:block;font:500 28px/1 var(--mono);letter-spacing:-.06em}
+  .fstep span{display:block;margin-top:7px;font-size:10.5px;line-height:1.25;color:var(--dark-muted)}
+  .fstep.zero b{color:#F2B48A}
+  .circle-wrap{position:relative;display:inline-block;padding:2px 5px}
+  .pen-circle{position:absolute;left:-9px;top:-8px;width:47px;height:43px;overflow:visible;pointer-events:none}
+  .pen-circle path{fill:none;stroke:var(--red);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+  .evidence-note{margin:14px 0 0;font-size:12.5px;line-height:1.5;color:var(--dark-muted)}
+  .run[hidden]{display:none}
+
+  .ticket{margin-top:18px;background:repeating-linear-gradient(45deg,rgba(142,106,30,.12) 0 2px,transparent 2px 9px),var(--surface);border:1px solid var(--line);border-left:3px solid var(--agent);border-radius:var(--radius);padding:17px 18px}
+  .ticket-head{display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:7px}
+  .ticket .kicker{font:10px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--agent)}
+  .ticket p{margin:0;font-size:15px;line-height:1.55;color:var(--ink-2)}
+  .ticket b{font-family:var(--mono);font-weight:500}
+
+  .receipts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:25px 0 0}
+  .receipt{padding:14px 16px;border-left:1px solid var(--line)}
+  .receipt:first-child{border-left:0;padding-left:0}
+  .receipt b{display:block;font:500 26px/1 var(--mono);letter-spacing:-.05em}
+  .receipt span{display:block;margin-top:7px;font:10px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .receipt small{display:block;margin-top:4px;font-size:11.5px;color:var(--muted)}
+  .receipt .pen-note{display:block;margin:6px 0 0;font:14px/1.05 var(--hand);letter-spacing:0;text-transform:none;color:var(--red)}
+
+  .offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .offer{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .offer h3{font:400 25px/1.1 var(--serif);margin:0 0 13px}
+  .offer ul{list-style:none;margin:0;padding:0}
+  .offer li{border-top:1px solid var(--line);padding:9px 0;font-size:15px;line-height:1.5;color:var(--ink-2)}
+  .offer li:first-child{border-top:0;padding-top:0}
+  .offer li b{display:block;font:10px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+  .offer-case{max-width:680px;margin-top:26px;border-top:1px solid var(--line);padding-top:17px}
+  .offer-case h3{font:400 25px/1.1 var(--serif);margin:0 0 8px}
+  .offer-case p{font-size:15.5px;line-height:1.6;color:var(--ink-2);margin:0 0 9px}
+  .offer-case strong{color:var(--ink)}
+  .case-card{border-left:3px solid var(--red);padding:2px 0 2px 16px;margin-top:20px;font-size:15px;line-height:1.6;color:var(--ink-2)}
+  .case-card b{display:block;font:10px/1.3 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+
+  .digest-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+  .digest{text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:14px;display:flex;flex-direction:column;gap:9px}
+  .digest:hover{border-color:var(--red)}
+  .digest .num{font:10px/1 var(--mono);letter-spacing:.1em;color:var(--red)}
+  .digest p{margin:0;font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+  .brief-details{margin-top:4px}
+  .brief{max-width:680px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:20px 22px;margin-top:12px}
+  .brief h3{font:400 25px/1.15 var(--serif);margin:0 0 15px}
+  .brief h4{font:10px/1.4 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--red);margin:20px 0 6px}
+  .brief h4:first-of-type{margin-top:0}
+  .brief p,.brief li{font-size:15.5px;line-height:1.65;color:var(--ink-2)}
+  .brief p{margin:0 0 10px}
+  .brief ul,.brief ol{margin:5px 0 13px;padding-left:20px}
+  .brief li{margin:4px 0}
+  .flash{background:rgba(176,58,38,.10);transition:background .5s ease}
+  .brief-end{font-size:12px;color:var(--muted);border-top:1px solid var(--line);margin-top:16px;padding-top:11px}
+
+  .contact{margin-top:68px;border-top:1px solid var(--line-strong);padding-top:22px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:44px}
+  .contact h2{font-size:clamp(2rem,3.2vw,2.8rem);margin-bottom:10px}
+  .contact p{font-size:15px;line-height:1.55;color:var(--ink-2);max-width:620px}
+  .contact-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 10px}
+  .copy-email{background:transparent;border:1px solid var(--line-strong);border-radius:var(--radius);padding:10px 13px;font:600 12px/1.2 var(--sans);color:var(--ink)}
+  .copy-email:hover{border-color:var(--red);color:var(--red)}
+  .signature{position:relative;font:10.5px/1.55 var(--mono);letter-spacing:.03em;color:var(--muted);margin-top:28px;padding-right:46px}
+  .signature .sig-stamp{position:absolute;right:0;top:0}
+  .signature strong{display:block;color:var(--ink);font:600 13px/1.4 var(--sans);letter-spacing:0;margin-bottom:3px}
+  .legend{display:flex;flex-direction:column;gap:10px;border-left:1px solid var(--line);padding-left:20px;margin-top:28px}
+  .legend p{margin:0;font-size:11.5px;line-height:1.55;color:var(--muted)}
+  .legend b{color:var(--ink)}
+  .rationale{border-top:1px solid var(--line);margin-top:36px;padding-top:14px;font:italic 14px/1.5 var(--serif);color:var(--muted);max-width:760px}
+  .top-email{text-decoration:none}
+
+  .workflow-tab{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:30;border:0;border-radius:0 2px 2px 0;background:var(--ink);color:var(--paper);padding:13px 9px;writing-mode:vertical-rl;font:10px/1.2 var(--mono);letter-spacing:.16em;text-transform:uppercase}
+  .workflow-tab:hover{background:var(--red)}
+
+  /* Operating Ledger v2 — signed in red */
+  .jz-stamp{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:2px solid var(--red);color:var(--red);font:600 10px/1 var(--mono);letter-spacing:.06em;border-radius:2px;transform:rotate(-4deg);flex:0 0 auto}
+  .masthead .jz-stamp{margin-left:auto}
+  .masthead .jz-stamp + .top-email{margin-left:14px}
+  .hl{position:relative;display:inline-block}
+  .pen-underline{position:absolute;left:-.04em;right:-.05em;bottom:-.13em;width:calc(100% + .09em);height:.28em;overflow:visible;pointer-events:none}
+  .pen-underline path{fill:none;stroke:var(--red);stroke-width:2.4;stroke-linecap:round;vector-effect:non-scaling-stroke}
+  .agentline{color:var(--agent);font-style:italic}
+  .struck{position:relative;display:inline-block;text-decoration:none}
+  .pen-strike{position:absolute;left:-3px;right:-3px;top:48%;width:calc(100% + 6px);height:.5em;overflow:visible;pointer-events:none;transform:translateY(-50%)}
+  .pen-strike path{fill:none;stroke:var(--red);stroke-width:2.1;stroke-linecap:round;vector-effect:non-scaling-stroke}
+  .cal-card .cal-val strong{color:var(--red)}
+  .folded-index{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:18px 0 0;font:11px/1.5 var(--mono);letter-spacing:.03em;color:var(--muted)}
+  .folded-index > span{color:var(--ink);text-transform:uppercase;letter-spacing:.1em}
+  .folded-index a{color:var(--red);text-decoration:none;border-bottom:1px solid rgba(176,58,38,.4);padding-bottom:1px}
+  .folded-index a:hover{border-bottom-color:var(--red)}
+  .pen-note{display:inline-block;margin-left:10px;font:14px/1.05 var(--hand);color:var(--red);transform:rotate(-2deg);white-space:nowrap}
+  .pen-note.tilt-r{transform:rotate(1.6deg) translateY(-2px)}
+  .pen-note.tilt-s{transform:rotate(-1.2deg) translateY(2px)}
+  .pen-note.dark{color:#F2B48A}
+  .pen-note.zero-note{display:block;margin:7px 0 0 auto;text-align:right;font-size:14px;color:#F2B48A}
+
+  .decision{border:1px solid var(--line);border-left:3px solid var(--red);background:var(--surface);border-radius:var(--radius);margin:18px 0;padding:0}
+  .decision summary{display:block;padding:15px 18px 14px;cursor:pointer}
+  .decision summary::after{content:none}
+  .decision .decision-kicker{display:block;font:9.5px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+  .decision .decision-title{display:block;font:400 25px/1.1 var(--serif);letter-spacing:-.01em;color:var(--ink);margin-bottom:3px}
+  .decision .decision-preview{display:block;font-size:14px;line-height:1.45;color:var(--ink-2)}
+  .decision .decision-cta{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:8px 11px;border:1px solid var(--red);border-radius:var(--radius);font:600 11px/1.2 var(--sans);color:var(--red)}
+  .decision summary:hover .decision-cta{background:var(--red);color:var(--paper)}
+  .decision .decision-cta:hover{background:var(--red);color:var(--paper)}
+  .decision .close-label{display:none}
+  .decision[open] .open-label{display:none}
+  .decision[open] .close-label{display:inline}
+  .decision[open] summary{border-bottom:1px solid var(--line)}
+  .decision > p{padding:13px 18px 15px;margin:0;font-size:15.5px;line-height:1.6;color:var(--ink-2);max-width:680px}
+  .decision > p + p{padding-top:0}
+  .cal-card .decision{margin:16px 0 0}
+  .cal-card .decision summary{padding:12px 14px 11px}
+  .cal-card .decision > p{padding:11px 14px 13px}
+  .cal-card .decision .decision-title{font-size:22px}
+
+  .role-tabs{display:inline-flex;gap:0;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);margin:2px 0 0}
+  .role-tab{border:0;border-right:1px solid var(--line);background:transparent;padding:10px 18px;font:600 13px/1.2 var(--sans);color:var(--muted)}
+  .role-tab:first-child{padding-left:18px}
+  .role-tab:last-child{border-right:0}
+  .role-tab[aria-selected="true"]{background:var(--ink);color:var(--paper);border-bottom-color:transparent}
+  .role-panel{margin-top:12px;border-top:1px solid var(--line)}
+  .run-tabs{display:inline-flex;gap:0;border:1px solid rgba(239,236,226,.28);border-radius:var(--radius);margin:14px 0 6px;background:rgba(15,22,29,.18)}
+  .run-tab:first-child{border-radius:var(--radius) 0 0 var(--radius)}
+  .run-tab:last-child{border-radius:0 var(--radius) var(--radius) 0}
+  .run-tab{padding:8px 11px;margin:0;border-right:1px solid rgba(239,236,226,.18);border-bottom:0;background:transparent}
+  .run-tab:first-child{padding-left:11px}
+  .run-tab:last-child{border-right:0}
+  .run-tab[aria-selected="true"]{background:rgba(239,236,226,.14);color:var(--dark-text);border-bottom-color:transparent;box-shadow:inset 0 -2px 0 #F2B48A}
+  .digest-open{display:inline-flex;margin-top:auto;font:10px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+  .digest:hover .digest-open{text-decoration:underline}
+  .brief-details > summary{display:flex;justify-content:space-between;align-items:center;gap:14px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);padding:13px 15px;font:600 13px/1.3 var(--sans)}
+  .brief-details > summary::after{content:"↓";font-size:16px;color:var(--red)}
+  .brief-details[open] > summary::after{content:"↑"}
+  .brief-details > summary:hover{border-color:var(--red)}
+  .brief li[id^="rf-"]{border-left:3px solid var(--red);padding-left:12px;margin-left:-20px;list-style:none;padding-top:5px;padding-bottom:5px}
+
+  .human-rail,.workflow-spine{display:none}
+  .human-rail{position:fixed;top:50%;transform:translateY(-50%);width:104px;z-index:25}
+  .human-rail .rail-label{display:block;margin-bottom:9px;font:9px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+  .human-rail a{display:block;padding:10px 0;border-top:1px solid var(--line);font:15px/1.15 var(--hand);color:var(--red);text-decoration:none;transform-origin:left center}
+  .human-rail a:nth-child(2){transform:rotate(-2.4deg)}
+  .human-rail a:nth-child(3){transform:rotate(1.1deg) translate(2px,1px)}
+  .human-rail a:nth-child(4){transform:rotate(-1.3deg) translate(-1px,2px)}
+  .human-rail a:last-child{border-bottom:1px solid var(--line)}
+  .human-rail a:hover{text-decoration:underline}
+  .workflow-spine{position:fixed;top:50%;transform:translateY(-50%);width:112px;z-index:25;flex-direction:column}
+  .spine-open{display:inline-flex;align-items:center;gap:5px;margin-bottom:10px;padding:6px 8px;border:1px solid var(--agent);border-radius:var(--radius);background:var(--surface);font:9px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--agent)}
+  .spine-open::after{content:"→";font-size:12px;line-height:1}
+  .spine-open:hover,.spine-open:focus-visible{background:var(--agent);color:var(--paper)}
+  .workflow-spine .spine-track{position:absolute;left:7px;top:49px;bottom:10px;width:2px;background:var(--agent);opacity:.8}
+  .spine-node{position:relative;display:grid;grid-template-columns:14px 1fr;gap:8px;align-items:start;border:0;background:transparent;padding:8px 0;text-align:left;color:var(--muted);font:11px/1.35 var(--mono);letter-spacing:.03em}
+  .spine-node .dot{position:relative;display:block;width:13px;height:13px;border:1px solid var(--agent);border-radius:50%;background:var(--paper);margin-top:1px}
+  .spine-node .dot::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--agent)}
+  .spine-node:hover,.spine-node:focus-visible{color:var(--ink)}
+  .spine-node:hover .dot{border-color:var(--red)}
+  .spine-node:hover .dot::after{background:var(--red)}
+  .spine-node b{display:block;font-weight:500;color:var(--agent)}
+  .spine-node:hover b{color:var(--red)}
+  .spine-node span b{display:inline}
+
+  dialog.workflow-dialog{position:fixed;inset:0 0 0 auto;margin:0;width:min(440px,94vw);height:100dvh;max-height:none;border:0;border-left:1px solid var(--line-strong);background:var(--paper);color:var(--ink);padding:0;overflow:hidden}
+  dialog.workflow-dialog::backdrop{background:rgba(15,22,29,.42)}
+  .wf-shell{height:100%;display:flex;flex-direction:column}
+  .wf-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;padding:22px 20px 17px;border-bottom:1px solid var(--line-strong);background:var(--surface)}
+  .wf-kicker{font:9.5px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .wf-head h2{font-size:29px;line-height:1.08}
+  .wf-bars{margin:9px 0 0;font:11.5px/1.5 var(--sans);color:var(--ink-2)}
+  .wf-bars b{font-weight:600;color:var(--ink)}
+  .wf-bars i{font-style:normal;color:var(--muted);margin:0 4px}
+  .wf-close{flex:0 0 auto;width:34px;height:34px;border:1px solid var(--line);background:transparent;border-radius:50%;color:var(--ink);font:20px/1 var(--mono)}
+  .wf-close:hover{border-color:var(--red);color:var(--red)}
+  .wf-lanes{display:flex;border-bottom:1px solid var(--line);background:var(--paper);padding:0 20px}
+  .wf-lane-btn{border:0;border-bottom:2px solid transparent;background:transparent;padding:11px 9px 9px;font:10px/1.2 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .wf-lane-btn:first-child{padding-left:0}
+  .wf-lane-btn[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--red)}
+  .wf-scroll{overflow:auto;padding:0 20px 16px;flex:1}
+  .wf-step{border-top:1px solid var(--line);padding:13px 0}
+  .wf-step:first-child{border-top:0}
+  .wf-step summary{display:flex;gap:8px;align-items:baseline;justify-content:flex-start;font:400 17px/1.25 var(--serif);color:var(--ink)}
+  .wf-step summary::after{font-size:17px;margin-left:auto}
+  .wf-step .wf-num{font:10px/1.4 var(--mono);color:var(--red);letter-spacing:.05em}
+  .wf-step .wf-body{padding:11px 0 2px 38px}
+  .wf-lane{display:block}
+  .wf-lane .wf-label{display:block;font:9.5px/1.4 var(--mono);letter-spacing:.09em;text-transform:uppercase;margin-bottom:4px}
+  .wf-me .wf-label{color:var(--red)}
+  .wf-agent .wf-label{color:var(--agent)}
+  .wf-lane p{margin:0;font-size:14px;line-height:1.55;color:var(--ink-2)}
+  .wf-fact{display:block;margin-top:8px;padding-top:7px;border-top:1px dotted var(--line);font:10.5px/1.5 var(--mono);color:var(--muted)}
+  .wf-tag{display:inline-block;margin-right:5px;padding:1px 5px;border:1px solid;border-radius:2px;font:8.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;vertical-align:1px}
+  .wf-tag.real{color:#1F6B4E;border-color:rgba(31,107,78,.5)}
+  .wf-tag.sample{color:#7A5A14;border-color:rgba(142,106,30,.55)}
+  .wf-body .wf-lane{padding:9px 0}
+  .wf-body .wf-lane:first-child{border-top:1px solid var(--line)}
+  .workflow-dialog[data-lane="both"] .wf-step .wf-body{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+  .workflow-dialog[data-lane="both"] .wf-step .wf-body > .wf-fact{grid-column:1/-1}
+  .workflow-dialog[data-lane="both"] .wf-step .wf-body .wf-lane{border-top:1px solid var(--line)}
+  .workflow-dialog[data-lane="both"] .wf-step .wf-body .wf-lane:nth-child(1){border-left:0;padding-left:0}
+  .workflow-dialog[data-lane="me"] .wf-agent{display:none}
+  .workflow-dialog[data-lane="agent"] .wf-me{display:none}
+  .workflow-dialog[data-lane="both"] .wf-body .wf-lane:last-child{border-top:1px solid var(--line)}
+  .wf-foot{border-top:1px solid var(--line-strong);padding:14px 20px 18px;background:var(--surface)}
+  .wf-foot p{margin:0 0 7px;font-size:12px;line-height:1.5;color:var(--ink-2)}
+  .wf-foot p:last-child{margin-bottom:0;color:var(--muted)}
+  .wf-foot strong{color:var(--ink)}
+  .evidence :focus-visible{outline-color:#F2B48A}
+  .js-init #role-panel-caio,.js-init #run-batch{display:none}
+  .decision,.brief-details{scroll-margin-top:24px}
+  .brief li[id^="rf-"]{scroll-margin-top:16px}
+  .noscript-workflow{margin-top:24px;border:1px solid var(--line);background:var(--surface);padding:14px 16px}
+  .noscript-workflow ol{padding-left:20px;font-size:13px;line-height:1.5;color:var(--ink-2)}
+  .noscript-workflow li{margin:0 0 8px}
+
+  @media (max-width:900px){
+    .page{padding:0 22px 58px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}
+    .stat:nth-child(4){border-top:1px solid var(--line)}
+    .section-body{margin-left:0}
+    .section-head{grid-template-columns:44px 1fr}
+    .contact{grid-template-columns:1fr;gap:26px}
+    .legend{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:14px}
+  }
+  @media (max-width:700px){
+    body{font-size:16px}
+    .masthead{gap:12px;font-size:9.5px}
+    .hero{padding-top:34px}
+    h1{font-size:clamp(2.6rem,12vw,3.6rem)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat b{font-size:30px}
+    .context{font-size:13px}
+    .cal-row{grid-template-columns:1fr;gap:2px}
+    .cal-key{padding-top:8px}
+    .cal-row{padding:11px 0}
+    .role-list li{grid-template-columns:1fr;gap:3px}
+    .struck{white-space:normal;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+    .pen-strike{display:none}
+    .funnel,.funnel.funnel-3{grid-template-columns:1fr}
+    .fstep{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:baseline;border-left:0;border-top:1px solid rgba(239,236,226,.17);padding:9px 0}
+    .fstep:first-child{border-top:0}
+    .fstep span{margin-top:0}
+    .receipts{grid-template-columns:1fr}
+    .receipt{border-left:0;border-top:1px solid var(--line);padding:12px 0}
+    .receipt:first-child{border-top:0}
+    .offer-grid{grid-template-columns:1fr}
+    .digest-grid{grid-template-columns:1fr}
+    .section{padding-top:48px}
+    .section-head{grid-template-columns:1fr;gap:5px}
+    .section-num{padding-top:0}
+    dialog.workflow-dialog{inset:auto 0 0 0;width:100%;height:min(88dvh,720px);border-left:0;border-right:0;border-top:1px solid var(--line-strong)}
+    .wf-head{padding:18px 17px 14px}
+    .wf-head h2{font-size:25px}
+    .wf-lanes{padding:0 17px}
+    .wf-scroll{padding:0 17px 14px}
+    .wf-step .wf-body{padding-left:14px}
+    .workflow-dialog[data-lane="both"] .wf-step .wf-body{display:block}
+    .wf-foot{padding:12px 17px calc(15px + env(safe-area-inset-bottom))}
+    .role-tab,.run-tab,.btn,.copy-email,.wf-lane-btn{min-height:44px}
+    .wf-close{width:44px;height:44px}
+    .brief{padding:16px 15px}
+    .contact h2{font-size:2.2rem}
+    .top-email{display:none}
+    .pen-note{white-space:normal}
+    .hero-actions{gap:10px}
+    .btn{padding:11px 13px}
+    .cal-card{padding:16px}
+    .evidence{padding:17px 15px}
+    .funnel .fstep b{font-size:24px}
+    .ticket{padding:14px 15px}
+  }
+  .workflow-tab{display:none}
+  @media (max-width:1359px){
+    body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+    .workflow-tab{display:flex;position:fixed;left:0;right:0;bottom:0;top:auto;transform:none;z-index:70;justify-content:center;align-items:center;gap:10px;border:0;border-radius:0;border-top:2px solid var(--red);background:var(--agent);color:var(--paper);padding:14px 18px calc(14px + env(safe-area-inset-bottom));writing-mode:horizontal-tb;font:600 10px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+    .workflow-tab::after{content:"→";color:#F2B48A;font:16px/1 var(--mono)}
+    .workflow-tab:hover{background:#2C536C}
+  }
+  @media (min-width:1360px){
+    .human-rail{display:block;left:max(16px,calc((100vw - 1120px) / 2 - 124px))}
+    .workflow-spine{display:flex;right:max(16px,calc((100vw - 1120px) / 2 - 120px))}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  @media print{
+    .progress,.workflow-tab,.copy-email,.run-tabs,.role-tabs,.human-rail,.workflow-spine,.folded-index,.digest-grid{display:none!important}
+    .page{max-width:none;padding:0}
+    body{background:#fff}
+    .evidence{background:#fff;color:#111;border:1px solid #111}
+    .evidence *{color:#111!important}
+    .stat b,.fstep b{color:#111!important}
+    .legend p:last-child{display:none}
+    details{break-inside:avoid}
+  }
+</style>
+<style>
+  /* Static print view: show every panel and folded section, hide interactive chrome. */
+  .progress,.skip,.workflow-tab,.human-rail,.workflow-spine,.folded-index,.role-tabs,.run-tabs,.digest-grid,.copy-email,.workflow-dialog .wf-close,.wf-lanes{display:none!important}
+  .role-panel,.run{display:block!important}
+  .role-panel[hidden],.run[hidden]{display:block!important}
+  .decision-cta,.decision summary::after,.wf-step summary::after,.brief-details>summary{display:none!important}
+  .role-panel+.role-panel{margin-top:14px}
+  #run-batch{margin-top:16px;padding-top:12px;border-top:1px solid rgba(15,22,29,.2)}
+  #run-batch::before{content:"Next-day outreach ? 28";display:block;font:10px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--agent);margin:0 0 8px}
+  dialog.workflow-dialog{display:block!important;position:static!important;inset:auto!important;width:auto!important;height:auto!important;max-height:none!important;border:1px solid var(--line)!important;background:var(--paper)!important;overflow:visible!important;margin:28px 0 0!important;padding:0!important}
+  .workflow-dialog::backdrop{display:none!important}
+  .wf-shell{height:auto!important;display:block!important}
+  .wf-scroll{overflow:visible!important;flex:none!important;padding:0 20px 16px!important}
+  .wf-head{padding:18px 20px 14px}
+  .wf-foot{padding:14px 20px 18px}
+  .wf-step .wf-body{padding-left:20px!important}
+  .wf-step{break-inside:avoid}
+  @media print{
+    dialog.workflow-dialog{break-before:page}
+    .brief-details,.brief{break-inside:auto!important}
+    .brief h3,.brief h4{break-after:avoid}
+    .contact{break-inside:avoid}
+    .role-panel{break-inside:avoid}
+    .evidence .funnel{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<button class="workflow-tab" type="button" aria-haspopup="dialog" aria-controls="workflow-dialog">The workflow · 5 steps</button>
+
+<nav class="human-rail" aria-label="Folded human decisions">
+  <span class="rail-label">My calls</span>
+  <a href="#reasoning-bar" data-open="reasoning-bar">the bar I changed →</a>
+  <a href="#reasoning-channel" data-open="reasoning-channel">the channel I chose →</a>
+  <a href="#reasoning-offer" data-open="reasoning-offer">the offer I designed →</a>
+</nav>
+
+<nav class="workflow-spine" aria-label="The workflow">
+  <button class="spine-open" type="button" aria-haspopup="dialog" aria-controls="workflow-dialog">The workflow</button>
+  <span class="spine-track" aria-hidden="true"></span>
+  <button class="spine-node" type="button" data-step="0" aria-haspopup="dialog" aria-controls="workflow-dialog"><span class="dot" aria-hidden="true"></span><span><b>01</b> Calibrate</span></button>
+  <button class="spine-node" type="button" data-step="1" aria-haspopup="dialog" aria-controls="workflow-dialog"><span class="dot" aria-hidden="true"></span><span><b>02</b> Strategy</span></button>
+  <button class="spine-node" type="button" data-step="2" aria-haspopup="dialog" aria-controls="workflow-dialog"><span class="dot" aria-hidden="true"></span><span><b>03</b> Shortlist</span></button>
+  <button class="spine-node" type="button" data-step="3" aria-haspopup="dialog" aria-controls="workflow-dialog"><span class="dot" aria-hidden="true"></span><span><b>04</b> Interview</span></button>
+  <button class="spine-node" type="button" data-step="4" aria-haspopup="dialog" aria-controls="workflow-dialog"><span class="dot" aria-hidden="true"></span><span><b>05</b> Close</span></button>
+</nav>
+
+<main class="page" id="main">
+  <div class="masthead">
+    <span class="who">Jaden Zhang · Recruiting work sample · Dec 2026</span>
+    <span class="jz-stamp" aria-hidden="true">JZ</span>
+    <a class="top-email" href="mailto:yuyang.jaden.zhang@gmail.com">Email ↗</a>
+  </div>
+
+  <header class="hero">
+    <div class="eyebrow">Recruiting work sample · Sole recruiter</div>
+    <h1><span class="hl">I set the bar.<svg class="pen-underline" viewBox="0 0 520 22" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C78 20 141 5 213 12 S355 21 516 8"/><path d="M18 17 C118 24 229 11 329 15 S459 20 505 13"/></svg></span><br><span class="agentline">The agent reads the volume.</span><br>I own the funnel.</h1>
+    <p class="lede">The agent reads, checks and drafts; I calibrate, review every message and recommend. The CEO makes the final hire.</p>
+    <div class="stats" role="group" aria-label="Outcomes">
+      <div class="stat"><b>15</b><span>hires in 6 months</span></div>
+      <div class="stat"><b>3</b><span>leadership hires</span></div>
+      <div class="stat"><b>4</b><span>jurisdictions</span></div>
+      <div class="stat"><b>0</b><span>agency fees</span></div>
+    </div>
+    <p class="context">Sole recruiter in 3 jurisdictions for a UAE-licensed Web3 digital-finance group. Every number below is mine end to end: source, screen, offer, close. All three leadership hires are still in post: EU Compliance has passed probation; CAIO and Head of BD are on probation.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#contact">Send me one role <span aria-hidden="true">→</span></a>
+      <span class="micro">one-page calibration · 20 min if useful</span>
+    </div>
+    <p class="folded-index">
+      <span>Three folded decisions</span>
+      <a href="#reasoning-bar" data-open="reasoning-bar">the bar I changed →</a>
+      <a href="#reasoning-channel" data-open="reasoning-channel">the channel I chose →</a>
+      <a href="#reasoning-offer" data-open="reasoning-offer">the offer I designed →</a>
+    </p>
+  </header>
+
+  <section class="cal-card" aria-labelledby="cal-title">
+    <div class="cal-kicker" id="cal-title">Head of BD · calibration change</div>
+    <div class="cal-row">
+      <span class="cal-key">CEO brief</span>
+      <span class="cal-val">“<span class="struck">can build a BD system and team from zero<svg class="pen-strike" viewBox="0 0 460 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C73 4 131 13 208 8 S338 14 457 7"/><path d="M10 13 C102 9 198 16 281 11 S392 14 449 10"/></svg></span>” <span class="mono">→ must-have</span> <span class="pen-note tilt-r">my edit</span></span>
+    </div>
+    <div class="cal-row">
+      <span class="cal-key">I moved</span>
+      <span class="cal-val"><strong>to nice-to-have.</strong> The product worked; we hadn’t proven who buys it, at what price, or how fast.</span>
+    </div>
+    <div class="cal-row">
+      <span class="cal-key">must-proves</span>
+      <span class="cal-val">personal FI/PSP close, with evidence · managed 3+ BD people, with evidence of how they coached and incentivized</span>
+    </div>
+    <details class="decision" id="reasoning-bar" open>
+      <summary>
+        <span class="decision-kicker">Decision 01 · the bar</span>
+        <span class="decision-title" role="heading" aria-level="3">Why I pushed back</span>
+        <span class="decision-preview">The CEO wanted a builder. I moved that to nice-to-have.</span>
+        <span class="decision-cta"><span class="open-label">Read the exchange →</span><span class="close-label">Close</span></span>
+      </summary>
+      <p>We most need at least one flagship account in the next six months. The BD system may come later when we get proof and plan to scale. So this person has to be personally in the field in the first six months. I pushed back on evidence, not preference. The CEO agreed.</p>
+    </details>
+  </section>
+
+  <section class="section" aria-labelledby="role-title">
+    <div class="section-head">
+      <div class="section-num">01</div>
+      <h2 id="role-title">Role calibration</h2>
+    </div>
+    <div class="section-body">
+      <p class="section-lede">Two must-proves, three probes. The rest only ranks.</p>
+      <div class="role-tabs" role="tablist" aria-label="Role calibration">
+        <button class="role-tab" id="role-tab-bd" type="button" role="tab" aria-selected="true" aria-controls="role-panel-bd" data-role="bd">Head of BD</button>
+        <button class="role-tab" id="role-tab-caio" type="button" role="tab" aria-selected="false" aria-controls="role-panel-caio" data-role="caio" tabindex="-1">CAIO</button>
+      </div>
+
+      <section class="role-panel" id="role-panel-bd" role="tabpanel" aria-labelledby="role-tab-bd" data-role="bd">
+        <h3>Head of BD</h3>
+        <ul class="role-list">
+          <li><span class="k">Must-haves</span><span>cross-border payments · English · personally closed complex B2B · FI/PSP outcomes · UAE</span></li>
+          <li><span class="k">2 must-proves</span><span>personal FI/PSP close, with evidence · managed 3+ BD people, with evidence of how they coached and incentivized <span class="pen-note">my bar</span></span></li>
+          <li><span class="k">3 probes</span><span>the deal · the six-month close plan · the team</span></li>
+          <li><span class="k">Probe 1 pass</span><span>one named FI/PSP deal, its client type, monthly volume and the candidate's personal role from scoping to first volume; “we closed it” fails.</span></li>
+          <li><span class="k">First 6 months</span><span>personally prove the model with flagship FI/PSP accounts; the full BD system is built when we expand.</span></li>
+          <li><span class="k">Nice-to-haves</span><span>built a BD system and team from zero · GCC FI/PSP relationships <span class="pen-note tilt-s">moved here</span></span></li>
+        </ul>
+      </section>
+
+      <section class="role-panel" id="role-panel-caio" role="tabpanel" aria-labelledby="role-tab-caio" data-role="caio">
+        <h3>CAIO</h3>
+        <ul class="role-list">
+          <li><span class="k">Must-haves</span><span>English + Chinese in meetings · 0→1 AI in production · a business result from AI · China</span></li>
+          <li><span class="k">2 must-proves</span><span>delivery loop with a number (before/after, adopted) · organization push (non-technical teams changed how they work)</span></li>
+          <li><span class="k">3 probes</span><span>the deployment · the build-vs-buy call · first six months</span></li>
+          <li><span class="k">Probe 1 pass</span><span>a named production deployment, its before/after number, and who adopted it; “we improved efficiency” fails.</span></li>
+          <li><span class="k">First 6 months</span><span>measurable product/engineering productivity with AI — before/after number, adopted by non-technical colleagues.</span></li>
+          <li><span class="k">Nice-to-haves</span><span>high-compliance AI delivery · public technical output</span></li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sourcing-title">
+    <div class="section-head">
+      <div class="section-num">02</div>
+      <h2 id="sourcing-title">Sourcing and screening</h2>
+    </div>
+    <div class="section-body">
+      <p class="section-lede">Where the high-quality candidates came from, and why most didn't pass.</p>
+      <div class="callout">
+        <strong>One judgment call</strong>
+        <div class="gate-strip">
+          <span class="gate-agent">agent first pass</span>
+          <span class="gate-line" aria-hidden="true"></span>
+          <svg class="gate-bar" viewBox="0 0 14 40" aria-hidden="true"><path d="M8 2 C5 9 10 15 7 21 S5 32 8 38"/><path d="M3 5 C6 12 2 19 5 25 S4 34 3 36"/></svg>
+          <span class="gate-human">I held both</span>
+          <span class="gate-result">proof first</span>
+        </div>
+        In the Head of BD test, the agent wanted to advance two profiles; I held both until each named one FI/PSP deal they personally closed.
+      </div>
+
+      <div class="evidence">
+        <div class="evidence-head">
+          <div class="evidence-title" role="heading" aria-level="3">One real job-board sweep · CAIO</div>
+          <span class="stamp real">REAL</span>
+        </div>
+        <div class="run-tabs" role="tablist" aria-label="Real runs">
+          <button class="run-tab" id="run-tab-board" type="button" role="tab" aria-selected="true" aria-controls="run-board" data-run="board">Job-board sweep</button>
+          <button class="run-tab" id="run-tab-batch" type="button" role="tab" aria-selected="false" aria-controls="run-batch" data-run="batch" tabindex="-1">Next-day outreach · 28</button>
+        </div>
+        <section class="run" id="run-board" role="tabpanel" aria-labelledby="run-tab-board" data-run="board">
+          <div class="funnel">
+            <div class="fstep"><b>371</b><span>profiles viewed</span></div>
+            <div class="fstep"><b>110</b><span>cleared the screen</span></div>
+            <div class="fstep"><b>4</b><span>full CVs</span></div>
+            <div class="fstep"><b>2</b><span>phone screens</span></div>
+            <div class="fstep"><b>2</b><span>first interviews</span></div>
+            <div class="fstep"><b>1</b><span>second interview</span></div>
+            <div class="fstep zero"><span class="circle-wrap"><b>0</b><svg class="pen-circle" viewBox="0 0 60 52" aria-hidden="true"><path d="M44 9 C27 1 8 12 5 27 C2 43 20 50 36 47 C51 44 57 29 51 17 C47 9 34 7 22 11"/></svg></span><span>hires</span></div>
+          </div>
+          <p class="evidence-note">371 → 110 → 4. The board gave me AI practitioners, not the AI leader.</p>
+          <p class="pen-note zero-note">kept the zero</p>
+        </section>
+        <section class="run" id="run-batch" role="tabpanel" aria-labelledby="run-tab-batch" data-run="batch">
+          <div class="funnel funnel-3">
+            <div class="fstep"><b>28</b><span>outreach messages</span></div>
+            <div class="fstep"><b>15</b><span>reviewed profiles</span></div>
+            <div class="fstep"><b>1</b><span>phone screen</span></div>
+          </div>
+          <p class="evidence-note">One next-day batch. Real outreach, not a synthetic test.</p>
+        </section>
+      </div>
+
+      <div class="ticket">
+        <div class="ticket-head">
+          <span class="kicker">Agent first pass · test run</span>
+          <span class="stamp sample">SAMPLE</span>
+        </div>
+        <p>10 synthetic profiles per role — <b>2m 10s</b> (CAIO) / <b>2m 21s</b> (Head of BD). One run, not a benchmark.</p>
+      </div>
+
+      <details class="decision" id="reasoning-channel" open>
+        <summary>
+          <span class="decision-kicker">Decision 02 · the channel</span>
+          <span class="decision-title" role="heading" aria-level="3">Priority, then channel</span>
+          <span class="decision-preview">Head of BD first. The board was a volume test.</span>
+          <span class="decision-cta"><span class="open-label">Read the channel call →</span><span class="close-label">Close</span></span>
+        </summary>
+        <p>I ranked the open roles against the business plan rather than the queue. Head of BD came first: the job was to validate the model. CAIO followed, scoped to product and engineering leverage rather than a new product from zero. A role without approved headcount did not enter sourcing. I ran up to five seats in parallel without treating them equally.</p>
+        <p>I matched the channel to the population. A job board was a volume test for CAIO. It gave me AI practitioners, not the AI leader. I moved the weight to the warm network, LinkedIn to target-company executives and technical communities; Wellfound and niche Telegram groups are supplements. Head of BD went straight to LinkedIn and the UAE network. I rewrote the Google X-ray keywords that pulled the wrong pool, then stopped scoring it.</p>
+      </details>
+
+      <div class="receipts" role="group" aria-label="Time from open to accepted offer">
+        <div class="receipt"><b>2 months</b><span>CAIO</span></div>
+        <div class="receipt"><b>3.5 weeks</b><span>Head of BD</span><span class="pen-note tilt-r">fastest of the three</span></div>
+        <div class="receipt"><b>6 weeks</b><span>Head of EU Compliance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="offer-title">
+    <div class="section-head">
+      <div class="section-num">03</div>
+      <h2 id="offer-title">Offer and close</h2>
+    </div>
+    <div class="section-body">
+      <div class="offer-grid">
+        <div class="offer">
+          <h3>CAIO</h3>
+          <ul>
+            <li><b>Base</b>fixed</li>
+            <li><b>Platform tokens</b>in place of equity</li>
+            <li><b>Project bonus</b>after probation; per accepted project</li>
+          </ul>
+        </div>
+        <div class="offer">
+          <h3>Head of BD</h3>
+          <ul>
+            <li><b>Base</b>fixed</li>
+            <li><b>Commission</b>personal + team; team discounted</li>
+            <li><b>Milestone</b>team building and account-stage progress</li>
+          </ul>
+        </div>
+      </div>
+
+      <details class="decision" id="reasoning-offer" open>
+        <summary>
+          <span class="decision-kicker">Decision 03 · the offer</span>
+          <span class="decision-title" role="heading" aria-level="3">How I designed the Head of BD framework</span>
+          <span class="decision-preview">One-sided commissions fail both ways.</span>
+          <span class="decision-cta"><span class="open-label">Read the design →</span><span class="close-label">Close</span></span>
+        </summary>
+        <p>The seat has to prove the model with flagship FI/PSP deals first, then build the repeatable engine. The incentive has to pay for both. I rejected the easy versions: a personal-only commission produces a hunter who never builds; a full-weight team commission produces a manager who rides the team.</p>
+        <p>Milestone pays for team building and account-stage progress: from selling one product to cross-selling, then the client's upstream and downstream also becoming our customers. The whole framework was designed against an ROI model: for every 1 unit of total package spend on this person, how much profit does the company retain? I took the cost, scenarios and failure modes to finance and the CEO before the candidate conversation.</p>
+      </details>
+
+      <div class="offer-case">
+        <h3>A CAIO offer asks one question:</h3>
+        <p><strong>will the company give this person scope, team, and budget?</strong></p>
+        <p><strong>CAIO close = a mandate.</strong> The candidate is deciding whether the company will give them the scope, team, budget, reporting line and long-term upside to build.</p>
+        <p><strong>Head of BD close = an economic deal.</strong> The candidate is deciding whether territory, target, team support and the pay mechanics make the upside real.</p>
+        <div class="case-card">
+          <b>From a real CAIO close</b>
+          The candidate held a competing offer; the real blocker was team, mandate and budget. One page, two options for the CEO; technical leader aligned first. Structures shown; amounts are private.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="show-title">
+    <div class="section-head">
+      <div class="section-num">04</div>
+      <h2 id="show-title">Show the work: one candidate brief</h2>
+    </div>
+    <div class="section-body">
+      <p class="section-lede">A real CAIO brief to the CEO, edited for anonymity; names, companies and amounts removed. The decision was whether to meet him.</p>
+      <div class="digest-grid">
+        <button class="digest" type="button" data-target="rf-1">
+          <span class="num">01 / REPLACE</span>
+          <p>He ran AI where others had ops, support and marketing. Here the people are in their seats — can he move them?</p>
+          <span class="digest-open">Open brief →</span>
+        </button>
+        <button class="digest" type="button" data-target="rf-2">
+          <span class="num">02 / CHECK</span>
+          <p>The company's numbers are not his; the [amount] peak needs its basis checked.</p>
+          <span class="digest-open">Open brief →</span>
+        </button>
+        <button class="digest" type="button" data-target="rf-3">
+          <span class="num">03 / VERIFY</span>
+          <p>No offer before a direct manager reference from the last two roles.</p>
+          <span class="digest-open">Open brief →</span>
+        </button>
+      </div>
+      <details class="brief-details" id="full-brief" open>
+        <summary>Read the full brief</summary>
+        <div class="brief">
+          <h3>Candidate A — CAIO</h3>
+          <p>Chinese, based in Shenzhen. 15+ years as a technical leader; 3+ years in AI. Most recently CTO / technical co-founder of an AI-native legal-tech company: 0→1 to commercialization. Earlier: a global payments platform, an exchange, and CTO roles at AI customer-service and AI mapping companies; teams from 3 to 30.</p>
+          <h4>Highlights</h4>
+          <p>At his last company: peak actual revenue [amount], a ten-person team, and 100k+ organic visitors a day on [amount] of ad spend. He was chief architect and main programmer; built the Agent Harness, evals, tool calls, memory and browser-use stack. English tested on the call. There were no ops, support or marketing people; AI agents ran ads, SEO and KOL.</p>
+          <h4>Why he is free</h4>
+          <p>The last company wound down in September 2026. Available immediately.</p>
+          <h4>Money</h4>
+          <p>Expects RMB [amount] a month, inside the band. Last cash package was above our band, so this looks like a landing price, not a market reset; test the motivation. Options and vesting are not set; no number promised.</p>
+          <h4>Red flags</h4>
+          <ul>
+            <li id="rf-1" tabindex="-1"><strong>Replacement vs. transformation:</strong> his last company had zero ops, support and marketing people, so AI filled the gap. Here the people are already in their seats; can he make them change how they work?</li>
+            <li id="rf-2" tabindex="-1"><strong>Attribution:</strong> the company's case volume and success claims are not his; the [amount] peak still needs its basis checked.</li>
+            <li id="rf-3" tabindex="-1"><strong>References:</strong> several early companies cannot be verified; I need a direct manager or colleague from the last two roles before an offer.</li>
+          </ul>
+          <p>None is a blocker yet; each is a question for the interview.</p>
+          <h4>Request</h4>
+          <p>I recommend moving him to formal interview. These are the three questions I would not delegate:</p>
+          <ol>
+            <li>Your last company wound down in September. What actually killed it, and what would you do differently? And the [amount] peak: how much was timing, how much a repeatable method?</li>
+            <li>Six months in, which two numbers do you want to be judged on?</li>
+            <li>At your last company there were no marketing, support or ops people; AI filled the gap. Here the people are in their seats. How do you get someone who doesn't want to change to actually use it — what do you ship first, and how do we know in 30 days?</li>
+          </ol>
+          <p class="brief-end">Redacted for this sample. Candidates and companies are not named.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div>
+      <h2 id="contact-title">Send me one role.</h2>
+      <p>I'll return the same one-page calibration for your seat — must-haves, must-proves, probes — then 20 minutes if it's useful. A full search takes scope, access, and time. The calibration doesn't. Not hiring? I'd still spend 20 minutes on how your team makes the role call.</p>
+      <div class="contact-actions">
+        <a class="btn" href="mailto:yuyang.jaden.zhang@gmail.com?subject=Recruiting%20work%20sample%20%E2%80%94%20one%20role">Send me one role <span aria-hidden="true">→</span></a>
+        <button class="copy-email" type="button">Copy email</button>
+        <span class="micro" aria-live="polite" id="copy-status"></span>
+      </div>
+      <div class="signature">
+        <span class="jz-stamp sig-stamp" aria-hidden="true">JZ</span>
+        <strong>Jaden Zhang</strong>
+        Shenzhen (UTC+8) · English working language, Mandarin native · 2.5 years full-cycle recruiting, 4 years in HR<br>
+        yuyang.jaden.zhang@gmail.com · linkedin.com/in/yuyangjadenzhang
+      </div>
+    </div>
+    <aside class="legend" aria-label="Legend">
+      <p><b>Real.</b> Roles, hires, outcomes, offer structures, search numbers and the close pattern.</p>
+      <p><b>Sample.</b> The 10 + 10 synthetic profiles and the timed first pass.</p>
+      <p><b>Real data</b> sits on a solid ink band. <b>Sample data</b> sits on a hatched ticket.</p>
+    </aside>
+  </section>
+
+  <p class="rationale">The loop runs in blue. The judgment is signed in red.</p>
+</main>
+
+
+
+<dialog open class="workflow-dialog" id="workflow-dialog" aria-labelledby="workflow-title" data-lane="both">
+  <div class="wf-shell">
+    <header class="wf-head">
+      <div>
+        <div class="wf-kicker">Operating ledger · process</div>
+        <h2 id="workflow-title">Same loop, two very different bars.</h2>
+        <p class="wf-bars"><b>Head of BD</b> personal FI/PSP close <i>·</i> <b>CAIO</b> delivery loop with a number</p>
+      </div>
+      <button class="wf-close" type="button" aria-label="Close workflow">×</button>
+    </header>
+    <div class="wf-lanes" role="group" aria-label="Show lane">
+      <button class="wf-lane-btn" type="button" data-lane="both" aria-pressed="true">Both</button>
+      <button class="wf-lane-btn" type="button" data-lane="me" aria-pressed="false">I set the bar</button>
+      <button class="wf-lane-btn" type="button" data-lane="agent" aria-pressed="false">Agent reads the volume</button>
+    </div>
+    <div class="wf-scroll">
+      <details class="wf-step" open>
+        <summary><span class="wf-num">01</span><span role="heading" aria-level="3">Calibrate the role with the CEO</span></summary>
+        <div class="wf-body">
+          <div class="wf-lane wf-me"><span class="wf-label">I set the bar</span><p>Why now, what breaks, the six-month deliverable, 3–4 observable gates. Nothing starts until the CEO answers. Then write the card: must-haves, 2 must-proves, 3 probes, first-six-month deliverable.</p></div>
+          <div class="wf-lane wf-agent"><span class="wf-label">Agent reads the volume</span><p>Reads the role; asks for clarification; drafts the card.</p></div>
+        </div>
+      </details>
+      <details class="wf-step" open>
+        <summary><span class="wf-num">02</span><span role="heading" aria-level="3">Set priority, channel and interview process</span></summary>
+        <div class="wf-body">
+          <div class="wf-lane wf-me"><span class="wf-label">I set the bar</span><p>Set priority, channel and interview process. Priority followed the business plan, not the queue: Head of BD first, CAIO second.</p></div>
+          <div class="wf-lane wf-agent"><span class="wf-label">Agent reads the volume</span><p>Maps the market; executes.</p></div>
+        </div>
+      </details>
+      <details class="wf-step" open>
+        <summary><span class="wf-num">03</span><span role="heading" aria-level="3">Read the short list; pick 3</span></summary>
+        <div class="wf-body">
+          <div class="wf-lane wf-me"><span class="wf-label">I set the bar</span><p>Read the short list; pick 3. In the Head of BD test, I held both agent-advanced profiles until each named one FI/PSP deal they personally closed.</p></div>
+          <div class="wf-lane wf-agent"><span class="wf-label">Agent reads the volume</span><p>Dedupes the queue; first pass with evidence, number checks and open questions.</p></div>
+          <div class="wf-fact wf-agent"><span class="wf-tag real">REAL</span>Job-board sweep: 371 viewed → 110 cleared → 4 full CVs.<br>Next-day outreach: 28 → 15 reviewed → 1 phone screen.</div>
+          <div class="wf-fact wf-agent"><span class="wf-tag sample">SAMPLE</span>10 synthetic profiles per role · first pass 2m 10s (CAIO) / 2m 21s (Head of BD).</div>
+        </div>
+      </details>
+      <details class="wf-step" open>
+        <summary><span class="wf-num">04</span><span role="heading" aria-level="3">Run the probes, the formal interview and the feedback record</span></summary>
+        <div class="wf-body">
+          <div class="wf-lane wf-me"><span class="wf-label">I set the bar</span><p>Run the probes, the formal interview and the feedback record. The probes differ by role: BD proves a closed deal; CAIO proves an adopted deployment.</p></div>
+          <div class="wf-lane wf-agent"><span class="wf-label">Agent reads the volume</span><p>Drafts 3 probes, 3 questions and the record.</p></div>
+        </div>
+      </details>
+      <details class="wf-step" open>
+        <summary><span class="wf-num">05</span><span role="heading" aria-level="3">Negotiate and close</span></summary>
+        <div class="wf-body">
+          <div class="wf-lane wf-me"><span class="wf-label">I set the bar</span><p>Negotiate and close.</p></div>
+          <div class="wf-lane wf-agent"><span class="wf-label">Agent reads the volume</span><p>Validates the offer on internal, external and financial checks.</p></div>
+          <div class="wf-fact"><span class="wf-tag real">REAL</span>Open → accepted offer: 3.5 weeks Head of BD · 2 months CAIO · 6 weeks Head of EU Compliance.</div>
+        </div>
+      </details>
+    </div>
+    <footer class="wf-foot">
+      <p><strong>Nothing goes out without me — every outreach, rejection and offer. The agent's job ends at the draft.</strong></p>
+      <p>The CEO makes the final hire.</p>
+    </footer>
+  </div>
+</dialog>
+
+
+</body>
+</html>
